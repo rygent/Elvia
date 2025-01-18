@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { MobileAuth } from '@/components/auth/mobile-auth';
 import { Topgg } from '@/components/icons';
 import { Link } from '@/components/link';
 import { ThemeSwitcher } from '@/components/theme-switcher';
@@ -31,6 +32,7 @@ export function MobileMenu({ className, ...props }: React.ComponentProps<typeof 
 			<MenuBarContent className="sm:flex-row sm:items-center sm:justify-end">
 				<ScrollArea>
 					<div className="mb-4 flex flex-col">
+						<MobileAuth />
 						<p className="mb-1 text-sm text-muted-foreground">{siteConfig.header.menu.label}</p>
 						{siteConfig.header.menu.items.map((item, index) => (
 							<MenuBarLink

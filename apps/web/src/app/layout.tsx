@@ -3,6 +3,7 @@ import { type Metadata, type Viewport } from 'next';
 import { fontHeading, fontMono, fontSans } from '@/lib/fonts';
 import { Provider } from '@/app/provider';
 import { siteConfig } from '@/config';
+import { Toaster } from '@elvia/ui';
 import { cn } from '@elvia/utils';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
@@ -68,7 +69,10 @@ export default function RootLayout({ children }: Readonly<React.PropsWithChildre
 				className={cn(`font-sans antialiased`, fontSans.variable, fontMono.variable, fontHeading.variable)}
 				suppressHydrationWarning
 			>
-				<Provider>{children}</Provider>
+				<Provider>
+					{children}
+					<Toaster richColors />
+				</Provider>
 				<Analytics />
 				<SpeedInsights />
 			</body>

@@ -1,4 +1,4 @@
-import { PrismaClient } from '../generated/prisma/client.js';
+import { PrismaClient } from '../generated/prisma/client';
 import { PrismaNeon } from '@prisma/adapter-neon';
 import 'dotenv/config';
 
@@ -11,4 +11,4 @@ export const prisma = global.prisma ?? new PrismaClient({ adapter });
 
 if (process.env.NODE_ENV !== 'production') global.prisma = prisma;
 
-export * from '../generated/prisma/client.js';
+export * from '../generated/prisma/client';

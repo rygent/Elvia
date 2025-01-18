@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { MainAuth } from '@/components/auth/main-auth';
 import { Elvia } from '@/components/icons';
 import { Link } from '@/components/link';
 import { MobileMenu } from '@/components/mobile-menu';
@@ -78,6 +79,7 @@ export function Header({ className, ...props }: React.ComponentProps<'div'>) {
 						</Link>
 					</Button>
 				</div>
+				<MainAuth />
 			</div>
 			<ul className="ms-auto flex flex-row items-center justify-end gap-1.5 sm:hidden">
 				<Button
