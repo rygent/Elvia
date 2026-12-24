@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "colorette": "^2.0.20",
-    "discord-api-types": "^0.38.54",
+    "discord-api-types": "^0.38.64",
     "moment": "^2.31.0",
     "moment-timezone": "^0.6.6",
     "undici": "^8.14.1",
