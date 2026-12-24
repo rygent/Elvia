@@ -56,5 +56,5 @@
   "optionalDependencies": {
     "bufferutil": "^4.3.0"
   },
-  "packageManager": "pnpm@11.29.1"
+  "packageManager": "pnpm@12.30.1"
 }
