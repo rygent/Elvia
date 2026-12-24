@@ -67,6 +67,7 @@ function mergeCommands(
 		if (subData.type !== ApplicationCommandType.ChatInput) return;
 
 		if (subGroup) {
+			if (parentCommand.type !== ApplicationCommandType.ChatInput) return;
 			let groupCommand = parentCommand.options?.find((opt) => opt.name === subGroup);
 			if (!groupCommand) {
 				groupCommand = {
@@ -88,6 +89,7 @@ function mergeCommands(
 				});
 			}
 		} else {
+			if (parentCommand.type !== ApplicationCommandType.ChatInput) return;
 			parentCommand.options?.push({
 				type: ApplicationCommandOptionType.Subcommand,
 				name: subData.name,
