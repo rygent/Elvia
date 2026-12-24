@@ -8,11 +8,16 @@ on:
       - reopened
       - synchronize
 
+permissions: {}
+
 jobs:
   pr-labeler:
     name: PR Labeler
     runs-on: ubuntu-latest
     if: github.event.action != 'edited'
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - name: Automatically label PR
         uses: actions/labeler@v7
