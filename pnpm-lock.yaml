@@ -75,8 +75,8 @@ importers:
         specifier: ^2.6.0
         version: 2.6.0(supports-color@10.2.2)
       '@sapphire/utilities':
-        specifier: ^3.18.2
-        version: 3.18.2
+        specifier: ^3.18.3
+        version: 3.18.3
       colorette:
         specifier: ^2.0.20
         version: 2.0.20
@@ -247,8 +247,8 @@ importers:
         specifier: ^11.4.3
         version: 11.4.3
       '@sapphire/utilities':
-        specifier: ^3.18.2
-        version: 3.18.2
+        specifier: ^3.18.3
+        version: 3.18.3
       discord-api-types:
         specifier: ^0.38.54
         version: 0.38.54
@@ -2457,8 +2457,8 @@ packages:
     resolution: {integrity: sha512-GyoJJ/4hAQPNO8cVWp67JUbFlK11cgSfgtu5YwoJNuXXxNsJ58Uh3ENmG5dkwibfGBebBRssfOZHwnKS1iiFvQ==}
     engines: {node: '>=v12', npm: '>=7'}
 
-  '@sapphire/utilities@3.18.2':
-    resolution: {integrity: sha512-QGLdC9+pT74Zd7aaObqn0EUfq40c4dyTL65pFnkM6WO1QYN7Yg/s4CdH+CXmx0Zcu6wcfCWILSftXPMosJHP5A==}
+  '@sapphire/utilities@3.18.3':
+    resolution: {integrity: sha512-Y57/O3lgdf13ezQ4C+KFZKINoQR+OOcQP200sG5imlwcHM7frqez6BwWHujyguodaZjRn7R8W4fMLp4ipDsBPw==}
     engines: {node: '>=v14.0.0'}
 
   '@shikijs/core@4.8.2':
@@ -8281,7 +8281,7 @@ snapshots:
 
   '@sapphire/cron@1.2.1':
     dependencies:
-      '@sapphire/utilities': 3.18.2
+      '@sapphire/utilities': 3.18.3
 
   '@sapphire/discord-utilities@4.0.0':
     dependencies:
@@ -8316,7 +8316,7 @@ snapshots:
       - encoding
       - supports-color
 
-  '@sapphire/utilities@3.18.2': {}
+  '@sapphire/utilities@3.18.3': {}
 
   '@shikijs/core@4.8.2':
     dependencies:
