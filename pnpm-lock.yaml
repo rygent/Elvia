@@ -149,8 +149,8 @@ importers:
         specifier: ^4.5.1
         version: 4.5.1
       '@hugeicons/react':
-        specifier: ^1.1.10
-        version: 1.1.10(react@19.3.1)
+        specifier: ^1.1.11
+        version: 1.1.11(react@19.3.1)
       '@t3-oss/env-nextjs':
         specifier: ^0.13.11
         version: 0.13.11(typescript@6.0.3)(valibot@1.4.2(typescript@6.0.3))(zod@4.6.7)
@@ -383,8 +383,8 @@ importers:
         specifier: ^4.5.1
         version: 4.5.1
       '@hugeicons/react':
-        specifier: ^1.1.10
-        version: 1.1.10(react@19.3.1)
+        specifier: ^1.1.11
+        version: 1.1.11(react@19.3.1)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -989,8 +989,8 @@ packages:
   '@hugeicons/core-free-icons@4.5.1':
     resolution: {integrity: sha512-tufgZAhqSRbGedE6mFWB1lCWwsYa+qnKty6k78H8wJ/fNaAlY64YqP5i8eT9Mnm1I/JJGNRg93ILRmgsgKEMYA==}
 
-  '@hugeicons/react@1.1.10':
-    resolution: {integrity: sha512-9tAsd92yMVVGP+E+d8cM+wc0VnXuYZHNbWQi7TOe8k2neawmhiaFmVFbzyruejhOMa197/LbgvSED32ayUo3ZA==}
+  '@hugeicons/react@1.1.11':
+    resolution: {integrity: sha512-Y5Ric97LUUqLG90nGruzqRtmZqid1V2QvvCaTZ7bHRs8ahmHLBCVBPc01mhwNaGSiyuAwv33DMd9kkuKmHut3Q==}
     peerDependencies:
       react: '>=16.0.0'
 
@@ -6915,7 +6915,7 @@ snapshots:
 
   '@hugeicons/core-free-icons@4.5.1': {}
 
-  '@hugeicons/react@1.1.10(react@19.3.1)':
+  '@hugeicons/react@1.1.11(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
