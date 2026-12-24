@@ -55,7 +55,7 @@
   },
   "optionalDependencies": {
     "@emotion/is-prop-valid": "^1.4.0",
-    "@fumadocs/mdx-remote": "^1.5.1"
+    "@fumadocs/mdx-remote": "^1.5.6"
   },
   "packageManager": "pnpm@11.29.1"
 }
