@@ -246,8 +246,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       '@sapphire/time-utilities':
-        specifier: ^1.7.14
-        version: 1.7.14
+        specifier: ^2.0.0
+        version: 2.0.0
       '@sapphire/type':
         specifier: ^3.0.0
         version: 3.0.0(supports-color@10.2.2)
@@ -2510,17 +2510,17 @@ packages:
     resolution: {integrity: sha512-cvGzxbba6sav2zZkH8GPf2oGk9yYoD5qrNWdu9fRehifgnFZJMV+nuy2nON2roRO4yQQ+v7MK/Pktl/HgfsUXg==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/cron@1.2.1':
-    resolution: {integrity: sha512-K96GX4UkzgC/Y2VHXVjhM2Bl4D04552nr/fDiOj9bOACW1+wqeFfLJ3eV6jleTSXmzPIwDvkPIUJLf8A5KSD+w==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/cron@2.0.0':
+    resolution: {integrity: sha512-XlCq1XKKB3o53JA6AOaGtMyY7N7ZByZyQmSloz+y4rbD79qKN9AzZlZoV3A01Orbh6ghguXBWARNcango0PRBA==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/discord-utilities@5.0.0':
     resolution: {integrity: sha512-9W+Mx0oKs+yuDC5Y/Fm9zXsnbGzIHed/QPRUHo5MziarxFJUZ6ZRopiFKy3s6dfdspYweISJs3R7efmmoV3flw==}
     engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
-  '@sapphire/duration@1.2.0':
-    resolution: {integrity: sha512-LxjOAFXz81WmrI8XX9YaVcAZDjQj/1p78lZCvkAWZB1nphOwz/D0dU3CBejmhOWx5dO5CszTkLJMNR0xuCK+Zg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/duration@2.0.0':
+    resolution: {integrity: sha512-nkksFA1WSzdNcNoh05JCtwPcGbtU0lTZZGdbNgoEhX9xTC3svBEJJN881T+wFmB3RpnOONEcxp/6pv7el7dZyw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/shapeshift@4.0.0':
     resolution: {integrity: sha512-d9dUmWVA7MMiKobL3VpLF8P2aeanRTu6ypG2OIaEv/ZHH/SUQ2iHOVyi5wAPjQ+HmnMuL0whK9ez8I/raWbtIg==}
@@ -2530,25 +2530,21 @@ packages:
     resolution: {integrity: sha512-xzvBr1Q1c4lCe7i6sRnrofxeO1QTP/LKQ6A6qy0iB4x5yfiSfARMEQEghojzTNALDTcv8En04qYNIco9/K9eZQ==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/time-utilities@1.7.14':
-    resolution: {integrity: sha512-UVJQ9oyzXcmJVVf9Y9ucGzRmKoPxe6SehpQlBNTX7CTVu0aj1lrEGL+bBa0Mu7hxF5DYXYjDYeO1e5BR0eg90Q==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/time-utilities@2.0.0':
+    resolution: {integrity: sha512-ZTtOs1OMMmXJ3eKOQ42laD5PuewqkKwk3T9dqXL2SOPuUx74xF+MYXHBnIAOBZMmvhLzMW423V7cVCwAXwFYTQ==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
-  '@sapphire/timer-manager@1.0.4':
-    resolution: {integrity: sha512-gc1JW8oui86f2l0T/1Iwd7hZTgus8b46slitTR2y0+wiMAEYxdp6vVTHvMAEHOqX8drkxK70aGfZmQKbAcgFqQ==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/timer-manager@2.0.0':
+    resolution: {integrity: sha512-MWFOM+apXZbjrr4tUboSBXP4xgQCJbSDuUFn0IYzzAjeZBXMQ8asGQAtSEcI7LryPEXTMETF5Z1S3ftdJZhdLw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
-  '@sapphire/timestamp@1.0.5':
-    resolution: {integrity: sha512-oNwWyNdbt5wm4aYZvlHl1+64U3g0xrFmRIHsnER7RgMxNnp/wmAE4yTK2oUHeadg3t4V9iYctPAQCF+aINke4g==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/timestamp@2.0.0':
+    resolution: {integrity: sha512-iM1W6KgxBQSHp/LLXv6bkLP+tqFJAl1KyueQuCcwKEHTMqhqqYpmkHthcvcy3L7toij55JaBOKJLSmT98Y6g8Q==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/type@3.0.0':
     resolution: {integrity: sha512-zxkC+InkvZgto+okaNyK4UgXnCzf5E16iP3EWi9UP1NIFf4cAcyS0fXBs09IinvPYp3Qc+ZAHgxiMDCtvEtpoA==}
     engines: {node: '>=v12', npm: '>=7'}
-
-  '@sapphire/utilities@3.18.3':
-    resolution: {integrity: sha512-Y57/O3lgdf13ezQ4C+KFZKINoQR+OOcQP200sG5imlwcHM7frqez6BwWHujyguodaZjRn7R8W4fMLp4ipDsBPw==}
-    engines: {node: '>=v14.0.0'}
 
   '@sapphire/utilities@4.0.0':
     resolution: {integrity: sha512-GBM5Caqiw7amBxwbeuXc6asBAZkiRPexXxjN9zX6jD8glpGTvq5zjnDOzeTsNAWhsRpZOc+KeFoWURbImS2Yww==}
@@ -8015,15 +8011,15 @@ snapshots:
 
   '@sapphire/async-queue@1.5.5': {}
 
-  '@sapphire/cron@1.2.1':
+  '@sapphire/cron@2.0.0':
     dependencies:
-      '@sapphire/utilities': 3.18.3
+      '@sapphire/utilities': 4.0.0
 
   '@sapphire/discord-utilities@5.0.0':
     dependencies:
       discord-api-types: 0.38.64
 
-  '@sapphire/duration@1.2.0': {}
+  '@sapphire/duration@2.0.0': {}
 
   '@sapphire/shapeshift@4.0.0':
     dependencies:
@@ -8032,16 +8028,16 @@ snapshots:
 
   '@sapphire/snowflake@3.5.5': {}
 
-  '@sapphire/time-utilities@1.7.14':
+  '@sapphire/time-utilities@2.0.0':
     dependencies:
-      '@sapphire/cron': 1.2.1
-      '@sapphire/duration': 1.2.0
-      '@sapphire/timer-manager': 1.0.4
-      '@sapphire/timestamp': 1.0.5
+      '@sapphire/cron': 2.0.0
+      '@sapphire/duration': 2.0.0
+      '@sapphire/timer-manager': 2.0.0
+      '@sapphire/timestamp': 2.0.0
 
-  '@sapphire/timer-manager@1.0.4': {}
+  '@sapphire/timer-manager@2.0.0': {}
 
-  '@sapphire/timestamp@1.0.5': {}
+  '@sapphire/timestamp@2.0.0': {}
 
   '@sapphire/type@3.0.0(supports-color@10.2.2)':
     dependencies:
@@ -8051,8 +8047,6 @@ snapshots:
     transitivePeerDependencies:
       - encoding
       - supports-color
-
-  '@sapphire/utilities@3.18.3': {}
 
   '@sapphire/utilities@4.0.0': {}
 
