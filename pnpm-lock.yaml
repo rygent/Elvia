@@ -243,8 +243,8 @@ importers:
         specifier: ^1.5.0
         version: 1.5.0
       '@sapphire/discord-utilities':
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^5.0.0
+        version: 5.0.0
       '@sapphire/time-utilities':
         specifier: ^1.7.14
         version: 1.7.14
@@ -2514,9 +2514,9 @@ packages:
     resolution: {integrity: sha512-K96GX4UkzgC/Y2VHXVjhM2Bl4D04552nr/fDiOj9bOACW1+wqeFfLJ3eV6jleTSXmzPIwDvkPIUJLf8A5KSD+w==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/discord-utilities@4.0.0':
-    resolution: {integrity: sha512-QAvrKNHgswz+ZX48WqSYpRiRzQcugNXXB1C3fR1qbpTJGd7Ckr2OWyFK88TyOksi3U2isrk8sMriTcAgaIe7Qg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/discord-utilities@5.0.0':
+    resolution: {integrity: sha512-9W+Mx0oKs+yuDC5Y/Fm9zXsnbGzIHed/QPRUHo5MziarxFJUZ6ZRopiFKy3s6dfdspYweISJs3R7efmmoV3flw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/duration@1.2.0':
     resolution: {integrity: sha512-LxjOAFXz81WmrI8XX9YaVcAZDjQj/1p78lZCvkAWZB1nphOwz/D0dU3CBejmhOWx5dO5CszTkLJMNR0xuCK+Zg==}
@@ -8015,7 +8015,7 @@ snapshots:
     dependencies:
       '@sapphire/utilities': 3.18.3
 
-  '@sapphire/discord-utilities@4.0.0':
+  '@sapphire/discord-utilities@5.0.0':
     dependencies:
       discord-api-types: 0.38.64
 
