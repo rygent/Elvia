@@ -249,8 +249,8 @@ importers:
         specifier: ^1.7.14
         version: 1.7.14
       '@sapphire/type':
-        specifier: ^2.6.0
-        version: 2.6.0(supports-color@10.2.2)
+        specifier: ^3.0.0
+        version: 3.0.0(supports-color@10.2.2)
       '@sapphire/utilities':
         specifier: ^3.18.3
         version: 3.18.3
@@ -2638,8 +2638,8 @@ packages:
     resolution: {integrity: sha512-oNwWyNdbt5wm4aYZvlHl1+64U3g0xrFmRIHsnER7RgMxNnp/wmAE4yTK2oUHeadg3t4V9iYctPAQCF+aINke4g==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/type@2.6.0':
-    resolution: {integrity: sha512-GyoJJ/4hAQPNO8cVWp67JUbFlK11cgSfgtu5YwoJNuXXxNsJ58Uh3ENmG5dkwibfGBebBRssfOZHwnKS1iiFvQ==}
+  '@sapphire/type@3.0.0':
+    resolution: {integrity: sha512-zxkC+InkvZgto+okaNyK4UgXnCzf5E16iP3EWi9UP1NIFf4cAcyS0fXBs09IinvPYp3Qc+ZAHgxiMDCtvEtpoA==}
     engines: {node: '>=v12', npm: '>=7'}
 
   '@sapphire/utilities@3.18.3':
@@ -5271,8 +5271,8 @@ packages:
     resolution: {integrity: sha512-Tz09sEL2EEuv5fFowm419c1+a/jSMiBjI9gHxVLrVdbUkkNUUfjsVYs9pVZu5oCon/kmRh9TfLEObFtkVxmY0w==}
     engines: {node: '>=8.0.0'}
 
-  nan@2.28.0:
-    resolution: {integrity: sha512-fTsDz99OTq2sVePhGdp4qQhggZFtKr64ZNVyVajRKtMOkJxYekplBh577PiJB12v/D3s2E5cGtOI45LWp6rnLQ==}
+  nan@2.30.0:
+    resolution: {integrity: sha512-P5mokDkSvCGBz6mZDD/2l+w9QoICRXdCyZ9ONGmTePr40oihJg3Kpn0YU3twKd6PJnwSlLBWNQeOT6yWEV2c4A==}
 
   nanoid@3.3.18:
     resolution: {integrity: sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w==}
@@ -6179,6 +6179,9 @@ packages:
 
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
   tsx@4.23.16:
     resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
@@ -8416,11 +8419,11 @@ snapshots:
 
   '@sapphire/timestamp@1.0.5': {}
 
-  '@sapphire/type@2.6.0(supports-color@10.2.2)':
+  '@sapphire/type@3.0.0(supports-color@10.2.2)':
     dependencies:
       '@discordjs/node-pre-gyp': 0.4.5(supports-color@10.2.2)
-      nan: 2.28.0
-      tslib: 2.8.1
+      nan: 2.30.0
+      tslib: 2.9.1
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -11345,7 +11348,7 @@ snapshots:
     dependencies:
       lru.min: 1.1.4
 
-  nan@2.28.0: {}
+  nan@2.30.0: {}
 
   nanoid@3.3.18: {}
 
@@ -12344,6 +12347,8 @@ snapshots:
       - vue-tsc
 
   tslib@2.8.1: {}
+
+  tslib@2.9.1: {}
 
   tsx@4.23.16:
     dependencies:
