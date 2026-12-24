@@ -33,7 +33,7 @@
   "dependencies": {
     "@prisma/adapter-neon": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "dotenv": "^17.4.2"
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
