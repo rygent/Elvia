@@ -38,7 +38,7 @@
     "prettier": "^3.10.3",
     "turbo": "^2.11.17",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.68.0"
+    "typescript-eslint": "^8.77.0"
   },
   "packageManager": "pnpm@11.29.1"
 }
