@@ -2,8 +2,7 @@ import { defineConfig } from 'tsdown';
 
 export default defineConfig({
 	deps: {
-		neverBundle: ['../generated/prisma/client.js'],
-		skipNodeModulesBundle: true
+		neverBundle: ['../generated/prisma/client.js']
 	},
 	entry: ['src/index.ts'],
 	nodeProtocol: 'strip',

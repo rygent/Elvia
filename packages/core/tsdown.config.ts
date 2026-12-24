@@ -1,9 +1,6 @@
 import { defineConfig } from 'tsdown';
 
 export default defineConfig({
-	deps: {
-		skipNodeModulesBundle: true
-	},
 	entry: ['src/index.ts'],
 	nodeProtocol: 'strip',
 	outExtensions({ format }) {
