@@ -33,7 +33,7 @@
     "@sapphire/type": "^3.0.0",
     "@sapphire/utilities": "^4.0.0",
     "colorette": "^2.0.20",
-    "discord-api-types": "^0.38.64",
+    "discord-api-types": "^0.38.65",
     "discord.js": "^14.29.0",
     "dotenv": "^18.0.10",
     "globby": "^17.0.0",
