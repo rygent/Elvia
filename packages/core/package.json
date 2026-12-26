@@ -43,7 +43,7 @@
     "eslint": "^10.17.0",
     "eslint-formatter-pretty": "^7.1.0",
     "prettier": "^3.10.3",
-    "tsdown": "^0.23.12",
+    "tsdown": "^0.23.13",
     "typescript": "^6.0.3"
   },
   "files": [
