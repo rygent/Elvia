@@ -301,8 +301,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       tsdown:
-        specifier: ^0.23.12
-        version: 0.23.12(tsx@4.23.16)(typescript@6.0.3)
+        specifier: ^0.23.13
+        version: 0.23.13(tsx@4.23.16)(typescript@6.0.3)
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -458,8 +458,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       tsdown:
-        specifier: ^0.23.12
-        version: 0.23.12(tsx@4.23.16)(typescript@6.0.3)
+        specifier: ^0.23.13
+        version: 0.23.13(tsx@4.23.16)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -495,8 +495,8 @@ importers:
         specifier: ^7.10.1
         version: 7.10.1(@types/node@26.6.12)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       tsdown:
-        specifier: ^0.23.12
-        version: 0.23.12(tsx@4.23.16)(typescript@6.0.3)
+        specifier: ^0.23.13
+        version: 0.23.13(tsx@4.23.16)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -541,8 +541,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       tsdown:
-        specifier: ^0.23.12
-        version: 0.23.12(tsx@4.23.16)(typescript@6.0.3)
+        specifier: ^0.23.13
+        version: 0.23.13(tsx@4.23.16)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -646,8 +646,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       tsdown:
-        specifier: ^0.23.12
-        version: 0.23.12(tsx@4.23.16)(typescript@6.0.3)
+        specifier: ^0.23.13
+        version: 0.23.13(tsx@4.23.16)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -6038,14 +6038,14 @@ packages:
   ts-mixer@6.0.4:
     resolution: {integrity: sha512-ufKpbmrugz5Aou4wcr5Wc1UUFWOLhq+Fm6qa6P0w0K5Qw2yhaUoiWszhCVuNQyNwrlGiscHOmqYoAox1PtvgjA==}
 
-  tsdown@0.23.12:
-    resolution: {integrity: sha512-WTzOcIIaQJtrJEgclNUz9pIzBrUZOtb5qjX+0cK+WibMETdwd5GybihvTJkWpqRwtRYB1E6vBs8jCCowKCMCIQ==}
+  tsdown@0.23.13:
+    resolution: {integrity: sha512-7xwZtXbEtvHYRJw72asmg1y3Z4Yv+4g6j6ASt4lfudkyHYOBAXno7AgXxVZZtDV1VP2AesKEKpBsi3UE3rUgrg==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@arethetypeswrong/core': ^0.18.1
-      '@tsdown/css': 0.23.12
-      '@tsdown/exe': 0.23.12
+      '@tsdown/css': 0.23.13
+      '@tsdown/exe': 0.23.13
       '@vitejs/devtools': '*'
       publint: ^0.3.8
       tsx: '*'
@@ -12176,7 +12176,7 @@ snapshots:
 
   ts-mixer@6.0.4: {}
 
-  tsdown@0.23.12(tsx@4.23.16)(typescript@6.0.3):
+  tsdown@0.23.13(tsx@4.23.16)(typescript@6.0.3):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
