@@ -347,8 +347,8 @@ importers:
         specifier: ^15.6.6
         version: 15.6.6(@oxc-project/types@0.164.0)(@types/mdast@4.0.4)(@types/mdx@2.0.14)(@types/react@19.3.4)(fumadocs-core@16.20.6(@mdx-js/mdx@3.1.1(supports-color@10.2.2))(@types/estree-jsx@1.0.5)(@types/hast@3.0.5)(@types/mdast@4.0.4)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.21(supports-color@10.2.2))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(zod@4.6.7))(next@16.5.3(@babel/core@7.29.21(supports-color@10.2.2))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(rolldown@1.6.0)(supports-color@10.2.2)
       motion:
-        specifier: ^15.0.3
-        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^15.1.0
+        version: 15.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@7.29.21(supports-color@10.2.2))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4222,8 +4222,8 @@ packages:
     resolution: {integrity: sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==}
     engines: {node: '>=14'}
 
-  framer-motion@15.0.3:
-    resolution: {integrity: sha512-JTZdDOaGU8bSoBSuZfgd6ChDjS69q3ikNblzl0BCzYAT54thl14AO3/l8vzJDZljazP1/Kf7AviquG89TkpJVA==}
+  framer-motion@15.1.0:
+    resolution: {integrity: sha512-ciwcfC+ay/A7sgHUSGAlBszX4sR8GeNKT+hM02gLGsIt4CJQtebBUfYMfd9C6kz/L1fzUN90TLF4FTyK/DyMoA==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -5172,14 +5172,14 @@ packages:
   moment@2.31.0:
     resolution: {integrity: sha512-0acOTfMiWOheYS4eoWb80yYMb/JLvVv9SHbs2PehaDzfUG0Bw855SKyk0IKTnPGa5+U2bmi3W68l1+sGLX/pvw==}
 
-  motion-dom@15.0.3:
-    resolution: {integrity: sha512-eqM+FHP/Xs49ZkeDbb6FTUeq/XETWiUgKESk5eMRhPYU2F0rg9plGEjMDw9q6+5GNSHjtl8VeOVJdCfHF5qsRQ==}
+  motion-dom@15.1.0:
+    resolution: {integrity: sha512-JQyul+6ZblWW8PtusolfCCuYaF6Aq/HudS/8MqSRML5Kb0rAFJ1EOogz1VXYzuQ1ElJF4C+G1YLHoCvjp1vFcA==}
 
-  motion-utils@15.0.0:
-    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
+  motion-utils@15.0.4:
+    resolution: {integrity: sha512-7yOerg8Y64CwhdN1Fke7QwLL2FUPDVWrLZuUKzMIqXet/+5fkV7fBi4w7mwpV1F9AwsMgc3cOfjrGncTV9D6vA==}
 
-  motion@15.0.3:
-    resolution: {integrity: sha512-TNEN/ALprlMM/uhPSZyTnf3volbuE383YZ2U54Vs46KMahPt6nUu6uE5/d/S3IkGgkFiF4Eo/x4bbgjP/8JBgQ==}
+  motion@15.1.0:
+    resolution: {integrity: sha512-XKVFDrDOKRy0mHsexOQnTHHH+803QkMudz2fx5n82ZBgDL9JC2ZabeWn4PIP6YJb4CfpIrDnfwQ6/C2Rj2v3Yg==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -10016,10 +10016,10 @@ snapshots:
       cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
-  framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  framer-motion@15.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      motion-dom: 15.0.3
-      motion-utils: 15.0.0
+      motion-dom: 15.1.0
+      motion-utils: 15.0.4
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11198,15 +11198,15 @@ snapshots:
 
   moment@2.31.0: {}
 
-  motion-dom@15.0.3:
+  motion-dom@15.1.0:
     dependencies:
-      motion-utils: 15.0.0
+      motion-utils: 15.0.4
 
-  motion-utils@15.0.0: {}
+  motion-utils@15.0.4: {}
 
-  motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  motion@15.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
