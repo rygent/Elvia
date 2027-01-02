@@ -279,8 +279,8 @@ importers:
         specifier: ^6.0.2
         version: 6.0.2
       systeminformation:
-        specifier: ^6.4.1
-        version: 6.4.1
+        specifier: ^6.8.1
+        version: 6.8.1
       undici:
         specifier: ^8.14.1
         version: 8.14.1
@@ -5998,8 +5998,8 @@ packages:
     resolution: {integrity: sha512-U+/AXT6LWsxnj2vz9HeUuPWBNgdWxjyIEjEPdbJARC9txmgPzo2VEdqnFo4hHaNyMPtycyVJrSaQYeQv/PoyyA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  systeminformation@6.4.1:
-    resolution: {integrity: sha512-IEwZCKelE48T7rxsdreP8XkZRWBiZ94NaSc4geLaiTo8LwNNlo4GtwKvyXuttZoqinXzrccs5s4CtlWzRXM19Q==}
+  systeminformation@6.8.1:
+    resolution: {integrity: sha512-iSucQ2v4ahRaHYBuo2eRZ8nlOp9xhDqfF2fE8eU3TyQ3e/7pLtTlUqTESs7h00AxpMhZkYfB6t8SoLCACWBXvg==}
     engines: {node: '>=20.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
@@ -12151,7 +12151,7 @@ snapshots:
       '@dual-bundle/import-meta-resolve': 4.2.1
       '@pkgr/core': 0.3.6
 
-  systeminformation@6.4.1: {}
+  systeminformation@6.8.1: {}
 
   tailwind-merge@3.7.3: {}
 
